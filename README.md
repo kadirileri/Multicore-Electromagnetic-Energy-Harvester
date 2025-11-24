@@ -5,7 +5,7 @@ The **Multicore-Electromagnetic-Energy-Harvester Dataset** was created to suppor
 **Citation:**  
 Please cite the following paper if you use this dataset:  
 Author: Kadir Ileri, Muhammed Samil Balci, Adem Dalcali  
-Title: A Deep Learning Approach for Inductance Prediction in Hybrid Multicore Electromagnetic Energy Harvesting Systems 
+Title: Inductance Prediction in Hybrid Multicore 
 Journal: XXX  
 Year: 2026  
 DOI: https://doi.org/xxx
